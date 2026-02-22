@@ -38,9 +38,20 @@ To follow along with this tutorial, you will need the following:
    - Photoresistor: These are specialized sensors that allow your system to detect changes in light
 
 ### Step 1: Setting up Thonny
-### Step 2: Setting up Your Microcontroller
-### Step 3: Testing, Testing, 1-2-3 (Confirming your Setup)
 
-Now that you have confirmed you can communicate with your microcontroller, we can move onto the lessons!
+The first step is to set up the computer we will be using to communicate with our microcontroller and send it code. To do this we will use [Thonny IDE](https://thonny.org/). I suggest using the portable installer link [here](https://github.com/thonny/thonny/releases/download/v4.1.7/thonny-4.1.7-windows-portable.zip). To make this tutorial easy, I will put this and everything else in a folder on my desktop named "code". To run Thonny IDE, click "thonny.exe" in the folder.
 
-## Lessons
+### Step 2: Testing, Testing, 1-2-3 (Confirming your Setup)
+
+Now that we have the tools that we need, let's confirm that the computer successfully talks to the microcontroller. Perform the following steps:
+
+1. Plug in the microcontroller into the computer using a USB Type-C cable **IMPORTANT NOTE** Keep the microcontroller in the breadboard to prevent shorts
+2. Open up Thonny and go to Tools>Options>Interpreter
+3. Under the "Which interpreter should Thonny use for running your code?" option (first option), select MicroPython (ESP32)
+4. Under the "Port or WebREPL" option (about half way down), select your microcontroller (there should be an option that ends in PORT X (X will differ)
+5. Press OK
+6. At the bottom left of the Thonny window, there should be a label with the port that you selected in the previous step.
+7. Finally to test your setup, type help() in the shell window at the bottom of the program.
+8. If you see text, the computer has sucessfully connected to the microcontroller.
+   
+Now that you have confirmed that you can communicate with your microcontroller, we can move onto the lessons!
